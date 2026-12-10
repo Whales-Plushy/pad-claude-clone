@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.eunwoo.claudebiz"
+    namespace = "com.claudebiz.launcher"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.eunwoo.claudebiz"
+        applicationId = "com.claudebiz.launcher"
         minSdk = 30
         targetSdk = 36
         versionCode = 1

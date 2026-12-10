@@ -1,4 +1,4 @@
-package com.eunwoo.claudebiz
+package com.claudebiz.launcher
 
 import android.app.Activity
 import android.content.pm.LauncherActivityInfo
